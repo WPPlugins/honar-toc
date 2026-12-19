@@ -1,0 +1,447 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fa_IR\n"
+"X-Domain: honar-toc\n"
+
+msgid "For single product pages, check Products."
+msgstr "برای صفحهٔ تک‌محصول، «محصولات» را تیک بزنید."
+
+msgid "The list is hidden when there are fewer headings."
+msgstr "اگر عنوان‌ها کمتر باشند، فهرست نشان داده نمی‌شود."
+
+msgid "Enter the height of your sticky header so headings are not hidden behind it."
+msgstr "اگر هدر ثابت دارید، ارتفاع آن را بنویسید تا عنوان زیر هدر نرود."
+
+msgid "Choose numeric anchors if text based links cause problems."
+msgstr "اگر در سایت یا افزونه‌ای لینک فارسی مشکل داشت، حالت عددی را انتخاب کنید."
+
+msgid "Top bar and active number"
+msgstr "نوار بالا، شمارهٔ فعال"
+
+msgid "One heading per line. Use * as a wildcard."
+msgstr "هر خط یک عنوان؛ برای الگو از ستاره (*) استفاده کنید."
+
+msgid "Sticky header height, used by all widgets."
+msgstr "ارتفاع هدر ثابت؛ برای همهٔ ویجت‌ها."
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Honar Graphic"
+msgstr "هنرگرافیک"
+
+msgid "Copy"
+msgstr "📋 کپی"
+
+msgid "Background"
+msgstr "پس‌زمینه"
+
+msgid "Restore the default palette after saving"
+msgstr "همهٔ رنگ‌ها به پالت پیش‌فرض برگردند (بعد از ذخیره)"
+
+msgid "Honar Table of Contents"
+msgstr "فهرست مطالب هنرگرافیک"
+
+msgid "General"
+msgstr "عمومی"
+
+msgid "Appearance"
+msgstr "ظاهر"
+
+msgid "Elementor widget"
+msgstr "فعال بودن ویجت"
+
+msgid "Advanced"
+msgstr "پیشرفته"
+
+msgid "Help"
+msgstr "راهنما"
+
+msgid "These are widget defaults. Each widget can override them in Elementor."
+msgstr "این‌ها مقدار پیش‌فرض ویجت هستند. هر ویجت را می‌توانید جداگانه داخل المنتور تغییر دهید."
+
+msgid "Shortcodes"
+msgstr "شورت‌کدها"
+
+msgid "Quick start"
+msgstr "شروع سریع"
+
+msgid "Choose the post types and save the settings."
+msgstr "نوع محتوا را انتخاب و تنظیمات را ذخیره کنید."
+
+msgid "Write your headings with H2 and H3."
+msgstr "عنوان‌ها را با H2 و H3 بنویسید."
+
+msgid "In Elementor, drag the Honar Table of Contents widget onto the page."
+msgstr "در المنتور ویجت «فهرست مطالب هنرگرافیک» را داخل صفحه بکشید."
+
+msgid "Add the honar-toc-ignore class to skip a heading."
+msgstr "برای نادیده گرفتن یک عنوان، کلاس honar-toc-ignore بدهید."
+
+msgid "No headings found. Check the display mode and heading tags, then click Update."
+msgstr "عنوانی پیدا نشد. حالت نمایش و تگ عنوان‌ها را بررسی و «به‌روزرسانی» کنید."
+
+msgid "Table of Contents"
+msgstr "فهرست مطالب"
+
+msgid "Persian digits (۱, ۲, ۳)"
+msgstr "اعداد فارسی (۱، ۲، ۳)"
+
+msgid "Latin digits (1, 2, 3)"
+msgstr "اعداد انگلیسی (1, 2, 3)"
+
+msgid "Hierarchical, Persian (۱.۲)"
+msgstr "سلسله‌مراتبی فارسی (۱.۲)"
+
+msgid "Hierarchical, Latin (1.2)"
+msgstr "سلسله‌مراتبی انگلیسی (1.2)"
+
+msgid "Bullets"
+msgstr "نقطه‌ای"
+
+msgid "No marker"
+msgstr "بدون علامت"
+
+msgid "Before the first heading (recommended)"
+msgstr "قبل از اولین عنوان (پیشنهادی)"
+
+msgid "Top of content"
+msgstr "ابتدای محتوا"
+
+msgid "After the first paragraph"
+msgstr "بعد از پاراگراف اول"
+
+msgid "End of content"
+msgstr "انتهای محتوا"
+
+msgid "Shortcode only"
+msgstr "فقط با شورت‌کد"
+
+msgid "🧭 Honar TOC"
+msgstr "🧭 فهرست مطالب هنرگرافیک"
+
+msgid "✅ Show in table of contents"
+msgstr "✅ نمایش در فهرست"
+
+msgid "Used by the automatic mode of the Honar TOC widget."
+msgstr "برای حالت «خودکار» ویجت فهرست مطالب هنرگرافیک."
+
+msgid "Level in the list"
+msgstr "سطح در فهرست"
+
+msgid "Automatic (from tag)"
+msgstr "خودکار (طبق تگ)"
+
+msgid "Level 1 (main)"
+msgstr "سطح ۱ (اصلی)"
+
+msgid "Level 2 (sub item)"
+msgstr "سطح ۲ (زیرمجموعه)"
+
+msgid "Level 3"
+msgstr "سطح ۳"
+
+msgid "Description shown under the item"
+msgstr "توضیحات زیر عنوان در فهرست"
+
+msgid "🧭 Table of Contents"
+msgstr "🧭 فهرست مطالب"
+
+msgid "Default (use settings)"
+msgstr "پیش‌فرض (طبق تنظیمات)"
+
+msgid "Always show"
+msgstr "نمایش اجباری"
+
+msgid "Disable for this item"
+msgstr "غیرفعال برای این مورد"
+
+msgid "Insert automatically in"
+msgstr "نمایش خودکار در"
+
+msgid "Position"
+msgstr "محل نمایش"
+
+msgid "Minimum number of headings"
+msgstr "حداقل تعداد عنوان"
+
+msgid "Heading levels"
+msgstr "سطح عنوان‌ها"
+
+msgid "List title"
+msgstr "عنوان فهرست"
+
+msgid "Excluded headings"
+msgstr "عنوان‌های مستثنا"
+
+msgid "Collapsible"
+msgstr "حالت بازشونده"
+
+msgid "Open and close the list by clicking its title"
+msgstr "فهرست با کلیک روی عنوان باز و بسته شود"
+
+msgid "Open by default"
+msgstr "در ابتدا باز باشد"
+
+msgid "Numbering style"
+msgstr "نوع شماره‌گذاری"
+
+msgid "Box width"
+msgstr "عرض کادر"
+
+msgid "Full width"
+msgstr "تمام‌عرض"
+
+msgid "Fit content"
+msgstr "متناسب با محتوا"
+
+msgid "Background color"
+msgstr "رنگ پس‌زمینه"
+
+msgid "Border color"
+msgstr "رنگ کادر"
+
+msgid "Title color"
+msgstr "رنگ عنوان"
+
+msgid "Link color"
+msgstr "رنگ لینک‌ها"
+
+msgid "Active and hover color"
+msgstr "رنگ مورد فعال/هاور"
+
+msgid "Corner radius (px)"
+msgstr "گردی گوشه‌ها (px)"
+
+msgid "Scrolling"
+msgstr "اسکرول"
+
+msgid "Smooth scrolling"
+msgstr "اسکرول نرم"
+
+msgid "Highlight the current section while scrolling"
+msgstr "هایلایت بخش جاری هنگام اسکرول"
+
+msgid "Top offset (px)"
+msgstr "فاصله از بالا (px)"
+
+msgid "Heading anchor type"
+msgstr "نوع لینک عنوان‌ها"
+
+msgid "Text based (#table-of-contents)"
+msgstr "متنی و فارسی (#فهرست-مطالب)"
+
+msgid "Numeric (#honar-toc-1)"
+msgstr "عددی (#honar-toc-1)"
+
+msgid "Enable the Honar TOC widget in Elementor"
+msgstr "ویجت «فهرست مطالب هنرگرافیک» در المنتور نمایش داده شود"
+
+msgid "Primary color"
+msgstr "رنگ اصلی (قرمز)"
+
+msgid "Secondary color"
+msgstr "رنگ دوم (طلایی)"
+
+msgid "List title color"
+msgstr "رنگ عنوان فهرست"
+
+msgid "Item text color"
+msgstr "رنگ متن آیتم‌ها"
+
+msgid "Hover and active color"
+msgstr "رنگ هاور / فعال"
+
+msgid "Description color"
+msgstr "رنگ توضیحات"
+
+msgid "Number color"
+msgstr "رنگ شماره"
+
+msgid "Reset colors"
+msgstr "بازنشانی رنگ‌ها"
+
+msgid "Persian (۱, ۲, ۳)"
+msgstr "فارسی (۱، ۲، ۳)"
+
+msgid "Latin (1, 2, 3)"
+msgstr "انگلیسی (1, 2, 3)"
+
+msgid "No numbers"
+msgstr "بدون شماره"
+
+msgid "Numbering"
+msgstr "شماره‌گذاری"
+
+msgid "Make it collapsible"
+msgstr "بازشونده باشد"
+
+msgid "Display"
+msgstr "نمایش"
+
+msgid "Show descriptions"
+msgstr "توضیحات نمایش داده شود"
+
+msgid "Save settings"
+msgstr "ذخیرهٔ تنظیمات"
+
+msgid "Shows the list at this position with default settings"
+msgstr "نمایش فهرست در همان محل (با تنظیمات پیش‌فرض)"
+
+msgid "Full example; every attribute is optional"
+msgstr "نمونهٔ کامل با گزینه‌ها؛ هر گزینه اختیاری است"
+
+msgid "Disables the list for this content only"
+msgstr "غیرفعال کردن فهرست فقط در همین محتوا"
+
+msgid "Headings and sections"
+msgstr "عنوان‌ها و بخش‌ها"
+
+msgid "Title"
+msgstr "عنوان"
+
+msgid "New heading"
+msgstr "عنوان جدید"
+
+msgid "Yes"
+msgstr "بله"
+
+msgid "No"
+msgstr "خیر"
+
+msgid "Heading tag"
+msgstr "تگ عنوان"
+
+msgid "Anchor ID (optional)"
+msgstr "شناسهٔ لینک (اختیاری)"
+
+msgid "Usually left empty. In manual list mode the row links to the matching heading on the page; the row text can be the heading or part of it."
+msgstr "معمولاً خالی بگذارید. در حالت «فقط فهرست دستی»، ردیف خودش به عنوان هم‌نام در «ویرایشگر متن» لینک می‌شود؛ کافی است متن ردیف، همان تیتر یا بخشی از آن باشد."
+
+msgid "Section text (optional)"
+msgstr "متن زیر عنوان (اختیاری)"
+
+msgid "Introduction"
+msgstr "معرفی"
+
+msgid "A short overview of the topic"
+msgstr "آشنایی کوتاه با موضوع"
+
+msgid "Features"
+msgstr "ویژگی‌ها"
+
+msgid "More details"
+msgstr "جزئیات بیشتر"
+
+msgid "List settings"
+msgstr "تنظیمات فهرست"
+
+msgid "Display mode"
+msgstr "حالت نمایش"
+
+msgid "List plus headings and text"
+msgstr "فهرست + نمایش عنوان‌ها و متن‌ها"
+
+msgid "Manual list (links to matching headings)"
+msgstr "فقط فهرست دستی (لینک خودکار به عنوان هم‌نام در صفحه)"
+
+msgid "Automatic: from selected Heading widgets"
+msgstr "خودکار: از ویجت‌های «عنوان» که تیک زده‌اید"
+
+msgid "Automatic: from headings in Text Editor widgets"
+msgstr "خودکار: از عنوان‌های داخل «ویرایشگر متن»"
+
+msgid "Select each Heading widget, open the Honar TOC section and enable Show in table of contents. Click Update to build the list."
+msgstr "ویجت «عنوان» (Heading) هر بخش را انتخاب کنید ← بخش «🧭 فهرست مطالب هنرگرافیک» ← تیک «نمایش در فهرست». بعد از زدن «به‌روزرسانی»، فهرست ساخته می‌شود."
+
+msgid "Tags to include"
+msgstr "کدام تگ‌ها در فهرست بیایند"
+
+msgid "Headings to exclude (one per line)"
+msgstr "عنوان‌هایی که نیایند (هر خط یکی)"
+
+msgid "Type the heading text exactly. Wildcards work: Questions*"
+msgstr "متن عنوان را همان‌طور که هست بنویسید. با * هم می‌شود: سوالات*"
+
+msgid "Descriptions (one per line: heading | description)"
+msgstr "توضیحات (هر خط: عنوان | توضیح)"
+
+msgid "Example: Technical details | Size, resolution and formats"
+msgstr "مثال: محتویات و مشخصات فنی پک | ابعاد، رزولوشن و فرمت‌ها"
+
+msgid "Show list title"
+msgstr "نمایش عنوان فهرست"
+
+msgid "Collapsible list"
+msgstr "بازشونده"
+
+msgid "Show item descriptions"
+msgstr "نمایش توضیحات"
+
+msgid "Scroll top offset (px)"
+msgstr "فاصله از بالا هنگام اسکرول (px)"
+
+msgid "Enter the height of your sticky header, if any."
+msgstr "اگر هدر ثابت دارید ارتفاع آن را بنویسید."
+
+msgid "List box"
+msgstr "کادر فهرست"
+
+msgid "Primary color (top bar and active)"
+msgstr "رنگ اصلی (نوار بالا / فعال)"
+
+msgid "Colored top bar"
+msgstr "نوار رنگی بالای کادر"
+
+msgid "Corner radius"
+msgstr "گردی گوشه‌ها"
+
+msgid "Padding"
+msgstr "فاصلهٔ داخلی"
+
+msgid "Color"
+msgstr "رنگ"
+
+msgid "List items"
+msgstr "آیتم‌های فهرست"
+
+msgid "Text color"
+msgstr "رنگ متن"
+
+msgid "Hover and active background"
+msgstr "پس‌زمینهٔ هاور / فعال"
+
+msgid "Divider color"
+msgstr "رنگ خط جداکننده"
+
+msgid "Vertical item spacing (px)"
+msgstr "فاصلهٔ عمودی آیتم‌ها (px)"
+
+msgid "Number badge"
+msgstr "نشان شماره"
+
+msgid "Active number color"
+msgstr "رنگ شماره در حالت فعال"
+
+msgid "Active number background"
+msgstr "پس‌زمینه در حالت فعال"
+
+msgid "Badge size (px)"
+msgstr "اندازهٔ نشان (px)"
+
+msgid "Badge radius (px)"
+msgstr "گردی نشان (px)"
+
+msgid "Section headings and text"
+msgstr "عنوان‌ها و متن بخش‌ها"
+
+msgid "Heading color"
+msgstr "رنگ عنوان‌ها"
+
+msgid "Heading side line color"
+msgstr "رنگ خط کنار عنوان"
+
+msgid "Copied"
+msgstr "✅ کپی شد"
+

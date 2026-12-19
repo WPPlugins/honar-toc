@@ -1,0 +1,27 @@
+.honar-toc{box-sizing:border-box;background:var(--honar-bg,#f8f9fb);border:1px solid var(--honar-bd,#e2e5ea);border-radius:var(--honar-r,10px);padding:14px 18px;margin:1.5em 0;font-size:.95em;line-height:1.9;color:var(--honar-lk,#2c3e50);text-align:start;clear:both}
+.honar-toc--w-full{width:100%}
+.honar-toc--w-auto{display:table;max-width:100%;min-width:260px}
+.honar-toc details{margin:0}
+.honar-toc__title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0;font-weight:700;font-size:1.05em;color:var(--honar-tt,#1d2327)}
+.honar-toc summary.honar-toc__title{cursor:pointer;list-style:none;outline-offset:3px}
+.honar-toc summary.honar-toc__title::-webkit-details-marker{display:none}
+.honar-toc summary.honar-toc__title::after{content:"";flex:none;width:8px;height:8px;border-inline-end:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-top:-4px;transition:transform .2s}
+.honar-toc details[open]>summary.honar-toc__title::after{transform:rotate(-135deg);margin-top:4px}
+.honar-toc__body{margin-top:10px}
+.honar-toc ol,.honar-toc ul{margin:0;padding:0;padding-inline-start:1.6em}
+.honar-toc ol ol,.honar-toc ul ul{margin:2px 0}
+.honar-toc li{margin:0;padding:1px 0;background:none}
+.honar-toc a{color:var(--honar-lk,#2c3e50);text-decoration:none;border:0;box-shadow:none;transition:color .15s}
+.honar-toc a:hover,.honar-toc a.is-active{color:var(--honar-ac,#d63638)}
+.honar-toc a.is-active{font-weight:700}
+.honar-toc--persian ol{list-style:persian}
+.honar-toc--decimal ol{list-style:decimal}
+.honar-toc--bullets ul{list-style:disc}
+.honar-toc--none ul{list-style:none;padding-inline-start:0}
+.honar-toc--none ul ul{padding-inline-start:1.2em}
+.honar-toc--hier ol,.honar-toc--hier_fa ol{list-style:none;counter-reset:honar;padding-inline-start:0}
+.honar-toc--hier ol ol,.honar-toc--hier_fa ol ol{padding-inline-start:1.4em}
+.honar-toc--hier li,.honar-toc--hier_fa li{counter-increment:honar}
+.honar-toc--hier li>a::before{content:counters(honar,".") " ";opacity:.75}
+.honar-toc--hier_fa li>a::before{content:counters(honar,".",persian) " ";opacity:.75}
+@media (max-width:600px){.honar-toc{padding:12px 14px}}

@@ -1,0 +1,10 @@
+.honar-wrap .honar-ver{font-size:12px;font-weight:400;background:#2c3e50;color:#fff;border-radius:20px;padding:2px 10px;margin-inline-start:8px;vertical-align:middle}
+.honar-wrap .form-table th{width:210px}
+.honar-wrap .honar-inl{display:inline-block;margin-inline-end:16px}
+.honar-card{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:6px 20px 14px;margin:14px 0;max-width:900px}
+.honar-card h2{margin:14px 0 8px;font-size:17px}
+.honar-card h3{margin:12px 0 6px}
+.honar-list{list-style:disc;padding-inline-start:20px}
+.honar-code{display:flex;align-items:center;gap:10px;background:#f6f7f7;border:1px solid #dcdcde;border-radius:6px;padding:8px 12px;margin:6px 0}
+.honar-code code{flex:1;background:none;padding:0;word-break:break-all;white-space:pre-wrap;text-align:left}
+.honar-foot{margin-top:20px;color:#646970}
